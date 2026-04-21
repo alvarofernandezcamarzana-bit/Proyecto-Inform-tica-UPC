@@ -1,0 +1,37 @@
+return fuera
+pop fuera
+breaks no se usan
+para evitar los returns en vez de usar el if usamos el while
+
+para poder solventar el no uso de breaks, pops y returns intentar usar medidas condicionales para salir de esa secuencia si no se cumplen tales condiciones
+
+tkinter, usar el gráfico dentro de la propia interfaz (no separado)--> concretando mejor, hay un gráfico de una caja encima de otra (schengen vs no Schengen), básicamente la profesora quiere que no se abra otra pestaña, sino que aparezca en la propia interfaz gráfica al plotearla
+
+
+esto a ser posible evitarlo:
+
+__all__ = [
+    "Airport",
+    "IsSchengenAirport",
+    "SetSchengen",
+    "PrintAirport",
+    "LoadAirports",
+    "SaveSchengenAirports",
+    "AddAirport",
+    "RemoveAirport",
+    "PlotAirports",
+    "MapAirports",
+    "ERROR_EMPTY_LIST",
+    "ERROR_NOT_FOUND",
+    "ERROR_FILE",
+]
+
+
+
+función orientada a objetos (no usarla) --> mirar el vídeo del profesor Miguel
+
+
+usar for si tenemos que recorrer algo o todo
+
+quizá podrías añadir algún color a la interfaz o los botones para que se pueda ver mejor
+
